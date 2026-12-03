@@ -67,6 +67,11 @@ class AppConstants {
 
   static const double noDiscountRate = 0.0;
 
+  // Create new discount for +4 items
+  static const double discountTierMoreItemsRate = 0.30;
+
+
+
   // ===== Decimal Precision =====
   static const int priceDecimalPlaces = 2;
 }
